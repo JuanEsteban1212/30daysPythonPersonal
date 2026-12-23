@@ -38,5 +38,5 @@ minutos = segundos_sobrantes // 60
 
 print('los minutos  son: ', minutos)
 
-segundos_en_minutos = segundos_sobrantes // 60
+segundos_en_minutos = segundos_sobrantes % 60
 print('los minutos en segundos son: ',segundos_en_minutos)
